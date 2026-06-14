@@ -53,7 +53,7 @@ $avatarColors = ['#6a1b9a', '#ff6b9d', '#4a148c', '#e91e63', '#9c27b0', '#d81b60
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Testimoni Pelanggan — Spa Relax</title>
+    <title>Testimoni Pelanggan — sewa pemandian & spa</title>
     <link rel="stylesheet" href="css/style.css">
     <script src="js/script.js" defer></script>
 </head>
@@ -64,7 +64,7 @@ $avatarColors = ['#6a1b9a', '#ff6b9d', '#4a148c', '#e91e63', '#9c27b0', '#d81b60
                 <div class="navbar-logo">
                     <a href="index.php" class="logo-link">
                         <span class="logo-emoji">🌸</span>
-                        <span class="logo-text">Spa Relax</span>
+                        <span class="logo-text">sewa pemandian & spa</span>
                     </a>
                 </div>
                 <ul class="nav-menu">
@@ -170,7 +170,7 @@ $avatarColors = ['#6a1b9a', '#ff6b9d', '#4a148c', '#e91e63', '#9c27b0', '#d81b60
     </section>
 
     <footer>
-        <p>&copy; 2026 Sewa Pemandian & Spa</p>
+        <p>Copyright&copy; 2026 Sewa Pemandian & Spa</p>
     </footer>
 </body>
 </html>

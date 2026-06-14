@@ -80,7 +80,7 @@ if ($_SERVER["REQUEST_METHOD"] === "POST") {
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Register - Spa Relax</title>
+    <title>Register - sewa pemandian & spa</title>
     <link rel="stylesheet" href="css/style.css">
     <script src="js/script.js" defer></script>
 </head>
@@ -91,7 +91,7 @@ if ($_SERVER["REQUEST_METHOD"] === "POST") {
                 <div class="navbar-logo">
                     <a href="index.php" class="logo-link">
                         <span class="logo-emoji">🌸</span>
-                        <span class="logo-text">Spa Relax</span>
+                        <span class="logo-text">sewa pemandian & spa</span>
                     </a>
                 </div>
                 <ul class="nav-menu">

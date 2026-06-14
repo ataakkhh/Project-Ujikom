@@ -77,7 +77,7 @@ if ($_SERVER["REQUEST_METHOD"] === "POST") {
                 <div class="navbar-logo">
                     <a href="index.php" class="logo-link">
                         <span class="logo-emoji">🌸</span>
-                        <span class="logo-text">Spa Relax</span>
+                        <span class="logo-text">sewa pemandian & spa</span>
                     </a>
                 </div>
                 <ul class="nav-menu">

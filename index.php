@@ -65,7 +65,7 @@ include('auth.php');
     </section>
 
     <footer>
-        <p>&copy; 2024 Sewa Pemandian & Spa</p>
+        <p>Copyright&copy; 2024 Sewa Pemandian & Spa</p>
     </footer>
 </body>
 </html>
